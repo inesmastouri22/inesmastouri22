@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 190" width="590" height="190" role="img" aria-label="Repository XAI: Jupyter Notebook"><style>
+@keyframes fade{to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes bflow{to{stroke-dashoffset:-84}}
+@keyframes bfall{to{stroke-dashoffset:-24}}
+@keyframes cardIn{from{opacity:0;transform:translateY(30px) scale(.92) skewY(2deg)}60%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ping{0%{r:4;opacity:.7}70%{r:12;opacity:0}100%{r:12;opacity:0}}
+.up{opacity:0;transform-box:fill-box;animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
+.grow{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);animation:grow .9s cubic-bezier(.2,.8,.2,1) forwards}
+.flow{stroke-dasharray:16 26;animation:bflow 3.2s linear infinite}
+.pflow{stroke-dasharray:3 13;animation:bflow 1.4s linear infinite}
+.fall{stroke-dasharray:4 6;animation:bfall .8s linear infinite}
+.card{opacity:0;transform-box:fill-box;transform-origin:50% 0;animation:cardIn 1s cubic-bezier(.2,.8,.2,1) forwards}
+.ping{animation:ping 2.2s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.grow{transform:none}.up,.card{opacity:1}}
+</style><defs><linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#141517"/><stop offset=".35" stop-color="#141517" stop-opacity="0"/></linearGradient><clipPath id="c"><rect width="590" height="190" rx="10"/></clipPath></defs><g class="card" style="animation-delay:0.22s"><g clip-path="url(#c)"><rect width="590" height="190" fill="#141517"/><svg x="360" y="86" width="230" height="104" viewBox="0 0 200 90" preserveAspectRatio="xMaxYMax meet" opacity="0.8"><path d="M0,74 C60,70 140,72 200,66 L200,90 L0,90Z" fill="#25282c"/>
+      <rect x="22" y="40" width="30" height="34" rx="4" fill="#7c848c" stroke="#4d545c"/><ellipse cx="37" cy="40" rx="15" ry="4" fill="#3f6782" stroke="#4d545c"/>
+      <path d="M52,62 H96 V48 H124" fill="none" stroke="#4d545c" stroke-width="7" stroke-linejoin="round"/><path d="M52,62 H96 V48 H124" fill="none" stroke="#6b737c" stroke-width="4" stroke-linejoin="round"/>
+      <path class="pflow" d="M52,62 H96 V48 H124" fill="none" stroke="#6aa9e8" stroke-width="2"/>
+      <ellipse cx="156" cy="56" rx="34" ry="9" fill="#3f6782" stroke="#4d545c"/><ellipse cx="156" cy="56" rx="22" ry="5" fill="none" stroke="#fff" opacity=".7"/>
+      <line x1="156" y1="56" x2="180" y2="56" stroke="#4d545c" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" from="0 156 56" to="360 156 56" dur="12s" repeatCount="indefinite"/></line></svg><rect x="350" y="0" width="240" height="190" fill="url(#fadeL)"/><rect width="590" height="4" fill="#DA5B0B"/></g><rect x=".5" y=".5" width="589" height="189" rx="10" fill="none" stroke="rgba(236,236,234,.11)"/><text x="26" y="52" font-family="'EB Garamond',Garamond,Georgia,'Times New Roman',serif" font-size="27" font-weight="600" letter-spacing="-.3" fill="#ececea">XAI</text><text x="564" y="46" text-anchor="end" font-family="'Hanken Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" fill="#6aa9e8">↗</text><circle cx="32" cy="159" r="6" fill="#DA5B0B"/><text x="46" y="164" font-family="'Hanken Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#ececea">Jupyter Notebook</text><text x="186" y="164" font-family="'Hanken Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#9a9da2">Updated 18 Jan 2025</text></g></svg>
