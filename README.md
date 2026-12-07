@@ -37,16 +37,16 @@
 
 <!-- REPOS:START -->
 <p align="center">
-  <a href="https://github.com/inesmastouri22/Machine-Learning-Tutorials---Beginners"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-1-dark.svg" /><img src="./profile/repo-1-light.svg" width="49%" alt="Machine-Learning-Tutorials---Beginners" /></picture></a>
-  <a href="https://github.com/inesmastouri22/AI-Ethics"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-2-dark.svg" /><img src="./profile/repo-2-light.svg" width="49%" alt="AI-Ethics" /></picture></a>
+  <a href="https://github.com/inesmastouri22/AI-Ethics"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-1-dark.svg" /><img src="./profile/repo-1-light.svg" width="49%" alt="AI-Ethics" /></picture></a>
+  <a href="https://github.com/inesmastouri22/Machine-Learning-Tutorials---Beginners"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-2-dark.svg" /><img src="./profile/repo-2-light.svg" width="49%" alt="Machine-Learning-Tutorials---Beginners" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/inesmastouri22/XAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-3-dark.svg" /><img src="./profile/repo-3-light.svg" width="49%" alt="XAI" /></picture></a>
-  <a href="https://github.com/inesmastouri22/Supervised-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-4-dark.svg" /><img src="./profile/repo-4-light.svg" width="49%" alt="Supervised-Learning" /></picture></a>
+  <a href="https://github.com/inesmastouri22/Supervised-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-3-dark.svg" /><img src="./profile/repo-3-light.svg" width="49%" alt="Supervised-Learning" /></picture></a>
+  <a href="https://github.com/inesmastouri22/web-scraping-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-4-dark.svg" /><img src="./profile/repo-4-light.svg" width="49%" alt="web-scraping-projects" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/inesmastouri22/Data-Science-Projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-5-dark.svg" /><img src="./profile/repo-5-light.svg" width="49%" alt="Data-Science-Projects" /></picture></a>
-  <a href="https://github.com/inesmastouri22/web-scraping-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-6-dark.svg" /><img src="./profile/repo-6-light.svg" width="49%" alt="web-scraping-projects" /></picture></a>
+  <a href="https://github.com/inesmastouri22/XAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-5-dark.svg" /><img src="./profile/repo-5-light.svg" width="49%" alt="XAI" /></picture></a>
+  <a href="https://github.com/inesmastouri22/Data-Science-Projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-6-dark.svg" /><img src="./profile/repo-6-light.svg" width="49%" alt="Data-Science-Projects" /></picture></a>
 </p>
 <!-- REPOS:END -->
 
