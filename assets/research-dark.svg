@@ -6,7 +6,7 @@
 .flow{stroke-dasharray:16 26;animation:bflow 3.2s linear infinite}
 .pflow{stroke-dasharray:3 13;animation:bflow 1.4s linear infinite}
 .fall{stroke-dasharray:5 7;animation:bfall .8s linear infinite}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
 
 .up{opacity:0;transform-box:fill-box;animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes rise{from{opacity:0;transform:perspective(900px) translateY(18px)}to{opacity:1;transform:none}}

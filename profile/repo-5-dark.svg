@@ -13,7 +13,7 @@
 .fall{stroke-dasharray:4 6;animation:bfall .8s linear infinite}
 .card{opacity:0;transform-box:fill-box;transform-origin:50% 0;animation:cardIn 1s cubic-bezier(.2,.8,.2,1) forwards}
 .ping{animation:ping 2.2s infinite}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.grow{transform:none}.up,.card{opacity:1}}
+
 </style><defs><linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#141517"/><stop offset=".35" stop-color="#141517" stop-opacity="0"/></linearGradient><clipPath id="c"><rect width="590" height="190" rx="10"/></clipPath></defs><g class="card" style="animation-delay:0.58s"><g clip-path="url(#c)"><rect width="590" height="190" fill="#141517"/><svg x="360" y="86" width="230" height="104" viewBox="0 0 200 90" preserveAspectRatio="xMaxYMax meet" opacity="0.8"><path d="M0,90 L0,60 L46,34 L80,52 L124,12 L168,46 L200,38 L200,90Z" fill="#59626d"/>
       <path d="M124,12 L134,21 L127,23 L121,19 L114,22Z M46,34 L53,40 L48,41 L43,39 L39,40Z" fill="#b9c0c8"/>
       <path d="M124,12 V2 M120,5 H128" stroke="#b8bec5" stroke-width="1.4" stroke-linecap="round"/>

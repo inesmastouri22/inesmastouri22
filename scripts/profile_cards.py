@@ -55,7 +55,6 @@ CSS = """
 .fall{stroke-dasharray:4 6;animation:bfall .8s linear infinite}
 .card{opacity:0;transform-box:fill-box;transform-origin:50% 0;animation:cardIn 1s cubic-bezier(.2,.8,.2,1) forwards}
 .ping{animation:ping 2.2s infinite}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.grow{transform:none}.up,.card{opacity:1}}
 """
 
 def esc(s):

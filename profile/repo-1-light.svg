@@ -13,7 +13,7 @@
 .fall{stroke-dasharray:4 6;animation:bfall .8s linear infinite}
 .card{opacity:0;transform-box:fill-box;transform-origin:50% 0;animation:cardIn 1s cubic-bezier(.2,.8,.2,1) forwards}
 .ping{animation:ping 2.2s infinite}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.grow{transform:none}.up,.card{opacity:1}}
+
 </style><defs><linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#ffffff" stop-opacity="0"/></linearGradient><clipPath id="c"><rect width="590" height="190" rx="10"/></clipPath></defs><g class="card" style="animation-delay:0.10s"><g clip-path="url(#c)"><rect width="590" height="190" fill="#ffffff"/><svg x="360" y="86" width="230" height="104" viewBox="0 0 200 90" preserveAspectRatio="xMaxYMax meet" opacity="0.9"><path d="M0,78 C60,72 140,74 200,70 L200,90 L0,90Z" fill="#e7eaed"/>
       <rect x="44" y="30" width="10" height="48" fill="#d3d9df" stroke="#7e8893"/><path d="M28,26 Q49,8 70,26 L57,36 L41,36Z" fill="#d3d9df" stroke="#7e8893"/>
       <path d="M49,78 V84 H120 V66 H160" fill="none" stroke="#7e8893" stroke-width="7" stroke-linejoin="round"/><path d="M49,78 V84 H120 V66 H160" fill="none" stroke="#aab2bb" stroke-width="4" stroke-linejoin="round"/>

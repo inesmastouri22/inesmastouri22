@@ -6,7 +6,7 @@
 .flow{stroke-dasharray:16 26;animation:bflow 3.2s linear infinite}
 .pflow{stroke-dasharray:3 13;animation:bflow 1.4s linear infinite}
 .fall{stroke-dasharray:5 7;animation:bfall .8s linear infinite}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
 
 .card{opacity:0;transform-box:fill-box;transform-origin:50% 0;animation:cardIn 1s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes cardIn{from{opacity:0;transform:translateY(34px) scale(.9) skewY(3deg)}60%{opacity:1}to{opacity:1;transform:none}}

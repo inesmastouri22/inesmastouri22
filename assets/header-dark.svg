@@ -6,7 +6,7 @@
 .flow{stroke-dasharray:16 26;animation:bflow 3.2s linear infinite}
 .pflow{stroke-dasharray:3 13;animation:bflow 1.4s linear infinite}
 .fall{stroke-dasharray:5 7;animation:bfall .8s linear infinite}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
 
 .cloud{animation:bdrift linear infinite}
 @keyframes bdrift{from{transform:translateX(-320px)}to{transform:translateX(2240px)}}
