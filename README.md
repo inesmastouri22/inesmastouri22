@@ -46,7 +46,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/inesmastouri22/XAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-5-dark.svg" /><img src="./profile/repo-5-light.svg" width="49%" alt="XAI" /></picture></a>
-  <a href="https://github.com/inesmastouri22/deutsch-a1-a2"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-6-dark.svg" /><img src="./profile/repo-6-light.svg" width="49%" alt="deutsch-a1-a2" /></picture></a>
+  <a href="https://github.com/inesmastouri22/R-Projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-6-dark.svg" /><img src="./profile/repo-6-light.svg" width="49%" alt="R-Projects" /></picture></a>
 </p>
 <!-- REPOS:END -->
 
