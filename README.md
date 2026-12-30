@@ -46,7 +46,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/inesmastouri22/XAI"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-5-dark.svg" /><img src="./profile/repo-5-light.svg" width="49%" alt="XAI" /></picture></a>
-  <a href="https://github.com/inesmastouri22/R-Projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-6-dark.svg" /><img src="./profile/repo-6-light.svg" width="49%" alt="R-Projects" /></picture></a>
+  <a href="https://github.com/inesmastouri22/tiny-steps-coding"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/repo-6-dark.svg" /><img src="./profile/repo-6-light.svg" width="49%" alt="tiny-steps-coding" /></picture></a>
 </p>
 <!-- REPOS:END -->
 
